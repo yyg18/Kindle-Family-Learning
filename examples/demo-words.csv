@@ -1,0 +1,85 @@
+id,grade,term,unit,unit_order,word,meaning,example,example_zh,ipa,book
+100001,3,1,我的一天,1,breakfast,早餐,I eat breakfast at seven.,我七点吃早餐。,,原创通用示例（非教材）
+100002,3,1,我的一天,1,cup,杯子,The cup is blue.,这个杯子是蓝色的。,,原创通用示例（非教材）
+100003,3,1,我的一天,1,garden,花园,We play in the garden.,我们在花园里玩。,,原创通用示例（非教材）
+100004,3,1,我的一天,1,bird,鸟,A bird sits on the tree.,一只鸟停在树上。,,原创通用示例（非教材）
+100005,3,1,我的一天,1,pencil,铅笔,This is my pencil.,这是我的铅笔。,,原创通用示例（非教材）
+100006,3,1,我的一天,1,book,书,I read a book at night.,我晚上读书。,,原创通用示例（非教材）
+100007,3,1,我的一天,1,happy,开心的,I feel happy today.,我今天很开心。,,原创通用示例（非教材）
+100008,3,1,我的一天,1,little,小的,A little dog runs fast.,一只小狗跑得很快。,,原创通用示例（非教材）
+100009,3,1,我的一天,1,green,绿色的,The grass is green.,草是绿色的。,,原创通用示例（非教材）
+100010,3,1,我的一天,1,water,水,Please drink some water.,请喝点水。,,原创通用示例（非教材）
+100011,3,1,我的一天,1,window,窗户,"Open the window, please.",请打开窗户。,,原创通用示例（非教材）
+100012,3,1,我的一天,1,friend,朋友,My friend likes drawing.,我的朋友喜欢画画。,,原创通用示例（非教材）
+100013,3,2,动物与自然,1,rabbit,兔子,The rabbit has long ears.,兔子有长耳朵。,,原创通用示例（非教材）
+100014,3,2,动物与自然,1,cloud,云,A white cloud floats by.,一朵白云飘过。,,原创通用示例（非教材）
+100015,3,2,动物与自然,1,flower,花,A flower grows by the door.,门边长着一朵花。,,原创通用示例（非教材）
+100016,3,2,动物与自然,1,fish,鱼,The fish swims in a pond.,鱼在池塘里游泳。,,原创通用示例（非教材）
+100017,3,2,动物与自然,1,rain,雨,The rain stops at noon.,雨在中午停了。,,原创通用示例（非教材）
+100018,3,2,动物与自然,1,leaf,叶子,A leaf falls to the ground.,一片叶子落到地上。,,原创通用示例（非教材）
+100019,3,2,动物与自然,1,nest,鸟巢,The bird makes a nest.,鸟筑了一个巢。,,原创通用示例（非教材）
+100020,3,2,动物与自然,1,stone,石头,I found a smooth stone.,我找到一块光滑的石头。,,原创通用示例（非教材）
+100021,3,2,动物与自然,1,river,河流,The river is wide.,这条河很宽。,,原创通用示例（非教材）
+100022,3,2,动物与自然,1,wind,风,The wind feels cool.,风吹来很凉爽。,,原创通用示例（非教材）
+100023,3,2,动物与自然,1,seed,种子,Plant a seed in the soil.,把种子种进土里。,,原创通用示例（非教材）
+100024,3,2,动物与自然,1,moon,月亮,The moon shines tonight.,今晚月亮很亮。,,原创通用示例（非教材）
+100025,4,1,学习与生活,1,library,图书馆,We visit the library on Fridays.,我们每周五去图书馆。,,原创通用示例（非教材）
+100026,4,1,学习与生活,1,answer,答案,Check your answer again.,再检查一下你的答案。,,原创通用示例（非教材）
+100027,4,1,学习与生活,1,quiet,安静的,The room is quiet now.,房间现在很安静。,,原创通用示例（非教材）
+100028,4,1,学习与生活,1,borrow,借入,May I borrow this book?,我可以借这本书吗？,,原创通用示例（非教材）
+100029,4,1,学习与生活,1,clock,钟,The clock says eight.,钟显示八点。,,原创通用示例（非教材）
+100030,4,1,学习与生活,1,finish,完成,I finish my work before dinner.,我在晚饭前完成作业。,,原创通用示例（非教材）
+100031,4,1,学习与生活,1,lunch,午餐,We have lunch together.,我们一起吃午餐。,,原创通用示例（非教材）
+100032,4,1,学习与生活,1,carry,携带,Can you carry the bag?,你能拿一下包吗？,,原创通用示例（非教材）
+100033,4,1,学习与生活,1,clean,清洁的,Keep your desk clean.,保持桌面整洁。,,原创通用示例（非教材）
+100034,4,1,学习与生活,1,share,分享,Let's share our ideas.,让我们分享想法。,,原创通用示例（非教材）
+100035,4,1,学习与生活,1,practice,练习,I practice writing each day.,我每天练习写字。,,原创通用示例（非教材）
+100036,4,1,学习与生活,1,return,归还,Return the book tomorrow.,明天归还这本书。,,原创通用示例（非教材）
+100037,4,2,探索世界,1,mountain,山,We see a mountain nearby.,我们看到附近有一座山。,,原创通用示例（非教材）
+100038,4,2,探索世界,1,bridge,桥,Walk across the bridge.,走过这座桥。,,原创通用示例（非教材）
+100039,4,2,探索世界,1,map,地图,Find the park on the map.,在地图上找到公园。,,原创通用示例（非教材）
+100040,4,2,探索世界,1,museum,博物馆,The museum has old paintings.,博物馆里有古老的画作。,,原创通用示例（非教材）
+100041,4,2,探索世界,1,travel,旅行,We travel by train.,我们乘火车旅行。,,原创通用示例（非教材）
+100042,4,2,探索世界,1,north,北方,The village is north of town.,村庄在城镇北面。,,原创通用示例（非教材）
+100043,4,2,探索世界,1,island,岛屿,The island has sandy beaches.,岛上有沙滩。,,原创通用示例（非教材）
+100044,4,2,探索世界,1,ticket,票,Keep your train ticket safe.,保管好你的火车票。,,原创通用示例（非教材）
+100045,4,2,探索世界,1,market,市场,We buy fruit at the market.,我们在市场买水果。,,原创通用示例（非教材）
+100046,4,2,探索世界,1,visit,参观,We visit a farm in spring.,我们春天去参观农场。,,原创通用示例（非教材）
+100047,4,2,探索世界,1,journey,旅程,Our journey begins today.,我们的旅程今天开始。,,原创通用示例（非教材）
+100048,4,2,探索世界,1,field,田野,The field is full of flowers.,田野里开满了花。,,原创通用示例（非教材）
+100049,5,1,科学与创意,1,experiment,实验,We try a simple experiment.,我们做一个简单的实验。,,原创通用示例（非教材）
+100050,5,1,科学与创意,1,measure,测量,Measure the length of the rope.,测量绳子的长度。,,原创通用示例（非教材）
+100051,5,1,科学与创意,1,shadow,影子,My shadow grows longer.,我的影子变长了。,,原创通用示例（非教材）
+100052,5,1,科学与创意,1,invent,发明,People invent useful tools.,人们发明实用的工具。,,原创通用示例（非教材）
+100053,5,1,科学与创意,1,energy,能量,Food gives us energy.,食物给我们能量。,,原创通用示例（非教材）
+100054,5,1,科学与创意,1,machine,机器,This machine makes paper.,这台机器制造纸张。,,原创通用示例（非教材）
+100055,5,1,科学与创意,1,observe,观察,Observe the plant every day.,每天观察这株植物。,,原创通用示例（非教材）
+100056,5,1,科学与创意,1,change,变化,Notice the change in color.,注意颜色的变化。,,原创通用示例（非教材）
+100057,5,1,科学与创意,1,surface,表面,The table has a smooth surface.,桌子的表面很光滑。,,原创通用示例（非教材）
+100058,5,1,科学与创意,1,question,问题,Ask a question about the picture.,问一个关于图片的问题。,,原创通用示例（非教材）
+100059,5,1,科学与创意,1,design,设计,We design a small model.,我们设计一个小模型。,,原创通用示例（非教材）
+100060,5,1,科学与创意,1,result,结果,Write down the result.,把结果写下来。,,原创通用示例（非教材）
+100061,5,2,合作与计划,1,team,团队,Our team works together.,我们的团队一起合作。,,原创通用示例（非教材）
+100062,5,2,合作与计划,1,project,项目,We plan a school project.,我们计划一个学校项目。,,原创通用示例（非教材）
+100063,5,2,合作与计划,1,decide,决定,Decide what to do first.,决定首先做什么。,,原创通用示例（非教材）
+100064,5,2,合作与计划,1,report,报告,Write a short report.,写一份简短的报告。,,原创通用示例（非教材）
+100065,5,2,合作与计划,1,prepare,准备,Prepare your bag tonight.,今晚准备好书包。,,原创通用示例（非教材）
+100066,5,2,合作与计划,1,invite,邀请,Invite a friend to play.,邀请一位朋友来玩。,,原创通用示例（非教材）
+100067,5,2,合作与计划,1,habit,习惯,Reading is a useful habit.,阅读是一个有益的习惯。,,原创通用示例（非教材）
+100068,5,2,合作与计划,1,support,支持,We support each other.,我们互相支持。,,原创通用示例（非教材）
+100069,5,2,合作与计划,1,suggest,建议,Suggest a new idea.,提出一个新想法。,,原创通用示例（非教材）
+100070,5,2,合作与计划,1,group,小组,Each group makes a poster.,每个小组制作一张海报。,,原创通用示例（非教材）
+100071,5,2,合作与计划,1,review,复习,Review your notes before class.,上课前复习笔记。,,原创通用示例（非教材）
+100072,5,2,合作与计划,1,goal,目标,Choose a small goal for today.,为今天选择一个小目标。,,原创通用示例（非教材）
+100073,6,1,思考与表达,1,compare,比较,Compare the two pictures.,比较这两张图片。,,原创通用示例（非教材）
+100074,6,1,思考与表达,1,reason,原因,Explain the reason for your choice.,解释你选择的原因。,,原创通用示例（非教材）
+100075,6,1,思考与表达,1,describe,描述,Describe what you see.,描述你看到的东西。,,原创通用示例（非教材）
+100076,6,1,思考与表达,1,improve,改善,Practice helps us improve.,练习帮助我们进步。,,原创通用示例（非教材）
+100077,6,1,思考与表达,1,opinion,观点,What is your opinion?,你的观点是什么？,,原创通用示例（非教材）
+100078,6,1,思考与表达,1,example,例子,Give an example from daily life.,举一个日常生活中的例子。,,原创通用示例（非教材）
+100079,6,1,思考与表达,1,remember,记住,Remember to check your work.,记得检查你的作业。,,原创通用示例（非教材）
+100080,6,1,思考与表达,1,challenge,挑战,A new challenge can be fun.,新的挑战也可以很有趣。,,原创通用示例（非教材）
+100081,6,1,思考与表达,1,protect,保护,We protect plants and animals.,我们保护动植物。,,原创通用示例（非教材）
+100082,6,1,思考与表达,1,discover,发现,Discover something new each day.,每天发现新事物。,,原创通用示例（非教材）
+100083,6,1,思考与表达,1,future,未来,Think about the future.,想想未来。,,原创通用示例（非教材）
+100084,6,1,思考与表达,1,explain,解释,Explain your idea clearly.,清楚地解释你的想法。,,原创通用示例（非教材）

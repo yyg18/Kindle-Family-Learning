@@ -1,0 +1,15 @@
+.DS_Store
+._*
+__pycache__/
+*.pyc
+*.sqlite*
+*.db
+*.log
+*.sdr/
+*.zip
+*.tar*
+.env*
+familylearning-state.lua*
+private/
+device-backup*/
+device-install*/
